@@ -22,7 +22,7 @@ export function generateMetadata({ params }: Props): Metadata {
 }
 
 function getYouTubeId(url: string): string | null {
-  const match = url.match(/[?&]v=([^&]+)/);
+  const match = url.match(/(?:[?&]v=|youtu\.be\/)([^?&]+)/);
   return match?.[1] ?? null;
 }
 

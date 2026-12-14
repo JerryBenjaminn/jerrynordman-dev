@@ -19,6 +19,27 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "jar-crossing",
+    title: "Jar Crossing",
+    year: 2026,
+    tags: ["Unity", "C#", "Yarn Spinner", "Life Sim", "Team Project"],
+    role: "Lead Programmer & Game Designer",
+    shortDesc: "A cozy 3D life sim where everyone is a jar. Help the islanders, repair your house and make it your own.",
+    longDesc: "Jar Crossing is a cozy 3D life sim made by a team of nine as a school project at Metropolia UAS. You arrive on Jar Island by ferry, meet its jar residents, take on their chores, race Jad around the island, and repair and furnish your own house. I was the lead programmer and did most of the game design. I built the core architecture and the main gameplay systems: quests, dialogue integration, inventory, crafting, decorating, NPC routines and UI. Built in Unity 6 with URP, Cinemachine and Yarn Spinner.",
+    thumbnail: "/projects/jar-crossing-title.jpg",
+    media: [
+      "/projects/jar-crossing-title.jpg",
+      "/projects/jar-crossing-cafe.jpg",
+      "/projects/jar-crossing-island.jpg",
+      "/projects/jar-crossing-garden.jpg",
+      "/projects/jar-crossing-arrival.jpg",
+      "/projects/jar-crossing-ferry.jpg",
+    ],
+    playUrl: "https://emilija-zvana.itch.io/jar-crossing",
+    youtubeUrl: "https://www.youtube.com/watch?v=8ItqK4bfurI",
+    featured: true,
+  },
+  {
     slug: "we-are-all-equal",
     title: "We Are All Equal",
     year: 2026,

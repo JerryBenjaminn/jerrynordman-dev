@@ -26,7 +26,7 @@ export function ProjectGallery({ thumbnail, media, title }: Props) {
       </div>
 
       {media.length > 1 && (
-        <div className="flex flex-row gap-2">
+        <div className="flex flex-row flex-wrap gap-2">
           {media.map((src) => (
             <button
               key={src}
